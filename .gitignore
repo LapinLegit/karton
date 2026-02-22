@@ -1,0 +1,12 @@
+*
+
+!/.gitignore
+!/README.md
+!/LICENSE
+
+!/CMakeLists.txt
+!/.clang*
+
+!/src
+!/src/*.cpp
+!/src/*.h
